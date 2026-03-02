@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Story Book",
+    "title": "A quiet haven where stories, ideas, and coffee-stained pages come alive.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://img.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_24307396.htm#fromView=search&page=1&position=3&uuid=3ab42ed5-ffb4-41f7-9260-b0ae4cd8c561&query=books"
+  },
+  {
+    "id": 2,
+    "name": "Story Book",
+    "title": "A quiet haven where stories, ideas, and coffee-stained pages come alive.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://www.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_24307396.htm#fromView=search&page=1&position=3&uuid=63bd3687-6fe4-4a5d-a339-5b31d50663c3&query=books"
+  },
+  {
+    "id": 3,
+    "name": "Story Book",
+    "title": "A quiet haven where stories, ideas, and coffee-stained pages come alive.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://www.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_24307396.htm#fromView=search&page=1&position=3&uuid=63bd3687-6fe4-4a5d-a339-5b31d50663c3&query=books"
+  },
+  {
+    "id": 4,
+    "name": "Story Book",
+    "title": "A quiet haven where stories, ideas, and coffee-stained pages come alive.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://www.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_24307396.htm#fromView=search&page=1&position=3&uuid=63bd3687-6fe4-4a5d-a339-5b31d50663c3&query=books"
+  },
+  {
+    "id": 5,
+    "name": "Story Book",
+    "title": "A quiet haven where stories, ideas, and coffee-stained pages come alive.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://www.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_24307396.htm#fromView=search&page=1&position=3&uuid=63bd3687-6fe4-4a5d-a339-5b31d50663c3&query=books"
+  },
+  {
+    "id": 6,
+    "name": "Story Book",
+    "title": "A quiet haven where stories, ideas, and coffee-stained pages come alive.",
+    "price": 0,
+    "category": "Free",
+    "image": "https://www.freepik.com/free-vector/hand-drawn-flat-design-stack-books-illustration_24307396.htm#fromView=search&page=1&position=3&uuid=63bd3687-6fe4-4a5d-a339-5b31d50663c3&query=books"
+  }
+]

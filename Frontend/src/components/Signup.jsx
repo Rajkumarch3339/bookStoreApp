@@ -1,16 +1,46 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, Navigate, useLocation, useNavigate } from "react-router-dom";
 import { useForm } from "react-hook-form";
 import Login from "./Login";
+import axios from "axios";
+import toast from "react-hot-toast";
 
 const Signup = () => {
+  const location = useLocation();
+  const navigate = useNavigate();
+  const from = location.state?.from?.pathname || "/";
   const {
     register,
     handleSubmit,
     formState: { errors },
   } = useForm();
 
-  const onSubmit = (data) => console.log(data);
+  const onSubmit = async (data) => {
+    //console.log(data);
+    const userInfo = {
+      fullname: data.fullname,
+      email: data.email,
+      password: data.password,
+    };
+    await axios
+      .post("http://localhost:4001/user/signup", userInfo)
+      .then((res) => {
+        //console.log(res);
+        if (res.data) {
+          //alert("Signup Successful");
+          toast.success("Signup Successful!");
+          navigate(from, { replace: true });
+        }
+        localStorage.setItem("Users", JSON.stringify(res.data.user));
+      })
+      .catch((err) => {
+        if (err.response) {
+          console.log(err);
+          //alert("Error: " + err.response.data.message);
+          toast.error("Error: " + err.response.data.message);
+        }
+      });
+  };
   return (
     <>
       <div className="flex h-screen items-center justify-center ">
@@ -20,6 +50,7 @@ const Signup = () => {
               <Link
                 to="/"
                 className="btn btn-sm btn-circle btn-ghost absolute right-2 top-2"
+                onClick={() => document.getElementById("my_modal_3").close()}
               >
                 ✕
               </Link>
@@ -32,9 +63,9 @@ const Signup = () => {
                     type="text"
                     className="input outline-none dark:bg-slate-900 dark:border-gray-500"
                     placeholder="Name"
-                    {...register("name", { required: true })}
+                    {...register("fullname", { required: true })}
                   />
-                  {errors.name && (
+                  {errors.fullname && (
                     <span className="text-sm text-red-500">
                       This field is required
                     </span>

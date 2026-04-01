@@ -39,7 +39,7 @@ const Banner = () => {
               Enter valid email address
             </div>
           </div>
-          <button className="btn btn-secondary mt-6">Secondary</button>
+          <button className="btn btn-secondary mt-6">Get Started</button>
         </div>
         <div className="w-full md:w-1/2 order-1 flex justify-center items-center">
           <img

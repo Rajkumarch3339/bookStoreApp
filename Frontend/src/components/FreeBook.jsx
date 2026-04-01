@@ -1,12 +1,25 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
+import axios from "axios";
 import "slick-carousel/slick/slick.css";
 import "slick-carousel/slick/slick-theme.css";
-import list from "../assets/list.json";
 import Slider from "react-slick";
 import Cards from "./Cards";
 
 const FreeBook = () => {
-  const filterData = list.filter((item) => item.category === "Free");
+  const [book, setBook] = useState([]);
+  useEffect(() => {
+    const getBook = async () => {
+      try {
+        const res = await axios.get("http://localhost:4001/book");
+        const updatedData = res.data.filter((item) => item.category === "Free");
+        console.log(updatedData);
+        setBook(updatedData);
+      } catch (error) {
+        console.log(error);
+      }
+    };
+    getBook();
+  }, []);
 
   var settings = {
     dots: true,
@@ -56,7 +69,7 @@ const FreeBook = () => {
         </div>
         <div>
           <Slider {...settings}>
-            {filterData.map((item) => (
+            {book.map((item) => (
               <Cards itemDetails={item} key={item.id} />
             ))}
           </Slider>
